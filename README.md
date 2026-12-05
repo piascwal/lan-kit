@@ -51,7 +51,7 @@ Dépendance Git, **figée sur une étiquette** : une correction ici ne change ri
 qu'il n'a pas mis à jour sa dépendance.
 
 ```bash
-npm install github:piascwal/lan-kit#v0.2.0
+npm install github:piascwal/lan-kit#v0.2.1
 ```
 
 Le paquet est livré en **TypeScript source** (pas de compilation) : le Vite du jeu le compile.
@@ -100,7 +100,9 @@ npm run typecheck && npm run lint && npm run format:check && npm test
 - Aucun fichier au-delà de 300 lignes de code (ESLint `max-lines`).
 - Toute modification de comportement s'accompagne d'un test ; un changement **incompatible**
   (signature, format de salon) donne une nouvelle version mineure (0.x) et une étiquette.
-- Les jeux fixent une version : `v0.2.0` → tag `v0.2.0`.
+- Les jeux fixent une version : `v0.2.1` → tag `v0.2.1`.
+- Le kit compile sous les options strictes que les jeux activent (`noUncheckedIndexedAccess`,
+  `exactOptionalPropertyTypes`) : il est livré en source, c'est donc le `tsc` du jeu qui le vérifie.
 
 ## Licence
 
