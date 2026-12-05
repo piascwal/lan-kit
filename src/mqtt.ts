@@ -158,7 +158,7 @@ export function correspond(filtre: string, topic: string): boolean {
 export interface OptionsClientMqtt {
   clientId: string;
   keepalive?: number;
-  will?: Testament;
+  will?: Testament | undefined;
 }
 
 export class ClientMqtt {

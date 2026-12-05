@@ -79,7 +79,7 @@ describe('empreinte du réseau local', () => {
     expect(await dechiffre(ici, topic, c)).toEqual({ nom: 'LYNX 12' });
     expect(await dechiffre(ailleurs, topic, c)).toBeNull();
     expect(await dechiffre(ici, `${ici.base}/parties/fedcba9876543210`, c)).toBeNull();
-    c[20] ^= 1;
+    c[20] = c[20]! ^ 1;
     expect(await dechiffre(ici, topic, c)).toBeNull();
   });
 
